@@ -10,8 +10,8 @@ proof that the job actually worked.
 `skills/ipongjkbase-browser/SKILL.md` covers:
 
 - **Built-in browser first** — saved logins, secure entry, approval cards
-- **When to use extra browser tools** — Playwright, Puppeteer, scraping,
-  visual QA, plain page fetch
+- **When to use extra browser tools** — agent-browser CLI snapshot loop,
+  Playwright, Puppeteer, scraping, visual QA, plain page fetch
 - **Login playbook** — OAuth first, secure password entry, login codes
   from connected email, alias traps, lockouts
 - **Captcha and bot walls** — honest attempts, alternate routes, handing
